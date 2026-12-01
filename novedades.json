@@ -2,13 +2,13 @@
  "mensaje": "Novedades de Marc y Claude",
  "paquetes": [
   {
-   "id": "app-29",
+   "id": "app-30",
    "tipo": "app",
-   "version": 29,
-   "titulo": "Versión 29",
-   "notas": "• Seguridad: las novedades van cifradas (solo las abre el programa)\n• Descargas de la web solo con cuenta",
-   "url": "https://raw.githubusercontent.com/lumimarcshows-web/fuente-musical-dmx-novedades/main/paquetes/app-29.bin",
-   "sha256": "8b7daf21bcc140d6183a78a0b4de3d4e8780547132c62fce443742019ae28f3f"
+   "version": 30,
+   "titulo": "Versión 30",
+   "notas": "• ☁️ Mi nube (solo la versión de Marc): sincroniza tus shows y baja tu música de Google Drive\n• El instalador copia la carpeta «musica» si va al lado\n• Web: el inicio de sesión ya no se cierra sin querer",
+   "url": "https://raw.githubusercontent.com/lumimarcshows-web/fuente-musical-dmx-novedades/main/paquetes/app-30.bin",
+   "sha256": "de2c98e5fdab02441745e6283e6937c393873408bb0e7d56db2574e6887355dd"
   },
   {
    "id": "shows-marc-y-claude-1",
